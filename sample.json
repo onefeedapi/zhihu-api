@@ -1,0 +1,22 @@
+{
+  "code": "ok",
+  "data": {
+    "items": [
+      {
+        "id": "a",
+        "url": "https://www.zhihu.com/question/123/answer/456"
+      },
+      {
+        "id": "b",
+        "url": "https://www.zhihu.com/question/123"
+      },
+      {
+        "id": "c",
+        "url": "https://example.org/question/123"
+      }
+    ]
+  },
+  "page": {
+    "has_more": false
+  }
+}
