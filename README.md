@@ -1,8 +1,12 @@
-# Zhihu API · Question deduplication
+# 知乎搜索 API 与问题去重 · Search Zhihu and group answers by question
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_en)
 
 Group results by the public question URL. 将同一问题下的回答合并，统计该页每个问题对应多少条结果。只使用知乎公开问题链接，忽略其他域名。
 
-[中文接口说明](https://onefeedapi.com/zh/apis/zhihu/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api) · [API reference](https://onefeedapi.com/apis/zhihu/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api)
+[中文接口说明](https://onefeedapi.com/zh/apis/zhihu/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api) · [API reference](https://onefeedapi.com/apis/zhihu/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api)
 
 ## 本地运行 · Offline demo
 
