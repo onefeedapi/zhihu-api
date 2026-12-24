@@ -2,7 +2,7 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
-[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_en)
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_zh&capability=zhihu.posts.search) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_en&capability=zhihu.posts.search) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=zhihu-api&utm_content=readme_en)
 
 Group results by the public question URL. 将同一问题下的回答合并，统计该页每个问题对应多少条结果。只使用知乎公开问题链接，忽略其他域名。
 
